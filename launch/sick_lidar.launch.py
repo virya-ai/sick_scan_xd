@@ -8,7 +8,7 @@ def generate_launch_description():
     launch_file_path = os.path.join(sick_scan_pkg, 'launch', 'sick_tim_5xx.launch')
 
     # Node for the LEFT LiDAR (.96)
-    lidar_left = Node(
+    lidar_2d_front_left = Node(
         package='sick_scan_xd',
         executable='sick_generic_caller',
         name='left_2D',
@@ -25,7 +25,7 @@ def generate_launch_description():
     )
 
     # Node for the RIGHT LiDAR (.97)
-    lidar_right = Node(
+    lidar_2d_front_right = Node(
         package='sick_scan_xd',
         executable='sick_generic_caller',
         name='right_2D',
@@ -42,6 +42,6 @@ def generate_launch_description():
     )
 
     return LaunchDescription([
-        lidar_left,
-        lidar_right
+        lidar_2d_front_left,
+        lidar_2d_front_right
     ])

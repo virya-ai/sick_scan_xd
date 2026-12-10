@@ -20,9 +20,9 @@ def generate_launch_description():
     ROS_DISTRO = os.environ.get('ROS_DISTRO')
 
     # RIGHT LiDAR - 192.168.0.96
-    right_arguments = [launch_file_path, 'nodename:=sick_tim581_right'] + extra_args
+    right_arguments = [launch_file_path, 'nodename:=sick_tim581_front_right'] + extra_args
     # LEFT LiDAR  - 192.168.0.97
-    left_arguments  = [launch_file_path, 'nodename:=sick_tim581_left']  + extra_args
+    left_arguments  = [launch_file_path, 'nodename:=sick_tim581_front_left']  + extra_args
 
     if ROS_DISTRO[0] <= "e":
         right_node = Node(package='sick_scan_xd', node_executable='sick_generic_caller',
