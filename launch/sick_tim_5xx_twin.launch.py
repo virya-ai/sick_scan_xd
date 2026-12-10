@@ -2,7 +2,7 @@
 
 Sensors_ws builds for one vehicle (src/build.sh <vehicle>). Each SICK sensor in that
 vehicle's sensors.yaml picks a config file (a sick_scan_xd .launch file, e.g.
-launch/virya_tim581_left_AMR50_Canopy.launch); sensor_configs installs it as
+launch/virya_tim581_front_left_AMR50_Canopy.launch); sensor_configs installs it as
 share/sensor_configs/vehicle/sick_scan_xd/<sensor name>.launch. This starts one
 sick_generic_caller per installed file, named after the sensor: one scanner or n,
 TiM581 or LD-MRS, all launched the same way. The file name is kept so whatever
